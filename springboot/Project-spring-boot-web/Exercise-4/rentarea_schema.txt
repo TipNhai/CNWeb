@@ -1,0 +1,8 @@
+COLUMN_NAME	DATA_TYPE
+buildingid	bigint
+createdby	varchar
+createddate	datetime
+id	bigint
+modifiedby	varchar
+modifieddate	datetime
+value	int
