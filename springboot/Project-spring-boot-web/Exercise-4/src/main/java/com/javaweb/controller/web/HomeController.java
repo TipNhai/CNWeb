@@ -1,5 +1,6 @@
 package com.javaweb.controller.web;
 
+import com.javaweb.enums.districtCode;
 import com.javaweb.model.request.BuildingSearchRequest;
 import com.javaweb.utils.BuildingType;
 import com.javaweb.utils.DistrictCode;
@@ -9,6 +10,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.web.authentication.logout.SecurityContextLogoutHandler;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.servlet.ModelAndView;
@@ -27,7 +29,7 @@ public class HomeController {
     public ModelAndView homePage(BuildingSearchRequest buildingSearchRequest, HttpServletRequest request) {
         ModelAndView mav = new ModelAndView("web/home");
         mav.addObject("modelSearch", buildingSearchRequest);
-        mav.addObject("districts", DistrictCode.type());
+        mav.addObject("districts", districtCode.type());
         mav.addObject("buildingTypes", BuildingType.type());
         mav.addObject("buildings", buildingService.findAllBuilding(null));
         return mav;
@@ -38,7 +40,7 @@ public class HomeController {
     public ModelAndView buidingList(BuildingSearchRequest buildingSearchRequest){
         ModelAndView mav = new ModelAndView("/web/list");
         mav.addObject("model", buildingSearchRequest);
-        mav.addObject("districts", DistrictCode.type());
+        mav.addObject("districts", districtCode.type());
         mav.addObject("buildingTypes", BuildingType.type());
         mav.addObject("products", buildingService.findAllBuilding(buildingSearchRequest));
         return mav;
@@ -56,7 +58,42 @@ public class HomeController {
         return mav;
     }
 
+    @GetMapping(value="/gioi-thieu")
+    public ModelAndView about(){
+        ModelAndView mav = new ModelAndView("/web/about");
+        return mav;
+    }
+
+    @GetMapping(value="/du-an")
+    public ModelAndView projects(){
+        ModelAndView mav = new ModelAndView("/web/projects");
+        mav.addObject("buildings", buildingService.findAllBuilding(null));
+        return mav;
+    }
+
+    @GetMapping(value="/van-phong")
+    public ModelAndView offices(){
+        ModelAndView mav = new ModelAndView("/web/offices");
+        mav.addObject("buildings", buildingService.findAllBuilding(null));
+        return mav;
+    }
+
+    @GetMapping(value="/thiet-ke")
+    public ModelAndView design(){
+        ModelAndView mav = new ModelAndView("/web/design");
+        mav.addObject("buildings", buildingService.findAllBuilding(null));
+        return mav;
+    }
+
+    @GetMapping(value="/toa-nha/{id}")
+    public ModelAndView buildingDetail(@PathVariable Long id){
+        ModelAndView mav = new ModelAndView("web/building_detail");
+        mav.addObject("building", buildingService.findById(id));
+        return mav;
+    }
+
 	@RequestMapping(value = "/login", method = RequestMethod.GET)
+
 	public ModelAndView login() {
 		ModelAndView mav = new ModelAndView("login");
 		return mav;

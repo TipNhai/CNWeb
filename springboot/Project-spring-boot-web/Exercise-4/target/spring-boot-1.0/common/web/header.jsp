@@ -53,14 +53,13 @@
 
                         <!-- Nav Links -->
                         <ul class="nav-menu d-none d-lg-flex list-unstyled m-0 gap-4">
-                            <li><a href="#" class="active">Căn hộ</a></li>
-                            <li><a href="#">Khách sạn</a></li>
-                            <li><a href="#">Biệt thự</a></li>
-                            <li><a href="#">Đất nền</a></li>
-                            <li><a href="#">Văn phòng</a></li>
-                            <li><a href="#">Mặt bằng</a></li>
-                            <li><a href="#">Dự án mới</a></li>
-                            <li><a href="#">More <i class="bi bi-chevron-down fs-12"></i></a></li>
+                            <li><a href="<c:url value='/san-pham'/>">Căn hộ</a></li>
+                            <li><a href="<c:url value='/lien-he'/>">Liên hệ</a></li>
+                            <li><a href="<c:url value='/gioi-thieu'/>">Giới thiệu</a></li>
+                            <li><a href="<c:url value='/du-an'/>">Dự án</a></li>
+                            <li><a href="<c:url value='/van-phong'/>">Văn phòng</a></li>
+                            <li><a href="<c:url value='/tin-tuc'/>">Tin tức</a></li>
+                            <li><a href="<c:url value='/thiet-ke'/>">Thiết kế</a></li>
                         </ul>
 
                         <!-- Mobile Toggle -->

@@ -33,10 +33,18 @@
                     <div class="payment-partners">
                         <p class="fs-12 fw-700 text-uppercase mb-2 opacity-50 ls-1">Đối tác thanh toán</p>
                         <div class="partner-grid d-flex flex-wrap gap-2">
-                             <div class="partner-card" style="font-size: 24px; color: #1a1f71;"><i class="fa-brands fa-cc-visa"></i></div>
-                             <div class="partner-card" style="font-size: 24px; color: #eb001b;"><i class="fa-brands fa-cc-mastercard"></i></div>
-                             <div class="partner-card" style="font-size: 24px; color: #0070ba;"><i class="fa-brands fa-cc-jcb"></i></div>
-                             <div class="partner-card" style="font-size: 24px; color: #003087;"><i class="fa-brands fa-cc-paypal"></i></div>
+                            <div class="partner-card" title="Visa">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" loading="lazy">
+                            </div>
+                            <div class="partner-card" title="Mastercard">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/200px-Mastercard-logo.svg.png" alt="Mastercard" loading="lazy">
+                            </div>
+                            <div class="partner-card" title="JCB">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/JCB_logo.svg/200px-JCB_logo.svg.png" alt="JCB" loading="lazy">
+                            </div>
+                            <div class="partner-card" title="PayPal">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/200px-PayPal.svg.png" alt="PayPal" loading="lazy">
+                            </div>
                         </div>
                     </div>
                 </div>

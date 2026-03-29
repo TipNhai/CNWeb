@@ -1,388 +1,176 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8"
-         pageEncoding="UTF-8"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 <%@include file="/common/taglib.jsp"%>
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html>
-<head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tin tức</title>
-</head>
-<body>
-<!-- MENU  -->
-<div class="page-wrapper">
-    <%--<header>--%>
-        <%--<div class="p-4">--%>
-            <%--<div class="row navbar">--%>
-                <%--<div class="col-12 col-md-3">--%>
-                    <%--<div class="logo">--%>
-                        <%--<a href="./ViewHome.html">--%>
-                            <%--<img src="https://bizweb.dktcdn.net/100/328/362/themes/894751/assets/logo.png?1676257083798"--%>
-                                 <%--alt="">--%>
-                        <%--</a>--%>
-                    <%--</div>--%>
-                <%--</div>--%>
-                <%--<div class="col-12 col-md-6">--%>
-                    <%--<div class="item-menu">--%>
-                        <%--<div class="nav nav1">--%>
-                            <%--<div class="nav-item p-2">--%>
-                                <%--<a class="nav-item-link" href="/trang-chu">--%>
-                                    <%--<span>Trang chủ</span>--%>
-                                <%--</a>--%>
-                            <%--</div>--%>
-                            <%--<div class="nav-item p-2">--%>
-                                <%--<a href='<c:url value='/gioi-thieu'/>'>--%>
-                                    <%--<span>Giới thiệu</span>--%>
-                                    <%--&lt;%&ndash;<span style="color: var(--primary-color);">Giới thiệu</span>&ndash;%&gt;--%>
-                                <%--</a>--%>
-                            <%--</div>--%>
-                            <%--<div class="nav-item p-2">--%>
-                                <%--&lt;%&ndash;<a class="nav-item-link" href="./Duan.html">&ndash;%&gt;--%>
-                                <%--<a href='<c:url value='/san-pham'/>'>--%>
-                                    <%--<span>Sản phẩm</span>--%>
-                                    <%--&lt;%&ndash;<span style="color: var(--primary-color);">Sản phẩm</span>&ndash;%&gt;--%>
-                                <%--</a>--%>
-                            <%--</div>--%>
-                            <%--<div class="nav-item p-2">--%>
-                                <%--&lt;%&ndash;<a class="nav-item-link" href="./TinTuc.html">&ndash;%&gt;--%>
-                                <%--<a href='<c:url value='/tin-tuc'/>'>--%>
-                                    <%--<span style="color: var(--primary-color);">Tin tức</span>--%>
-                                <%--</a>--%>
-                            <%--</div>--%>
-                            <%--<div class="nav-item p-2">--%>
-                                <%--<a href='<c:url value='/lien-he'/>'>--%>
-                                    <%--<span>Liên hệ</span>--%>
-                                <%--</a>--%>
-                            <%--</div>--%>
-                        <%--</div>--%>
-                    <%--</div>--%>
-                <%--</div>--%>
-                <%--<div class="col-12 col-md-3">--%>
-                    <%--<button class="btn btn-primary px-4">--%>
-                        <%--Liên hệ tư vấn--%>
-                    <%--</button>--%>
-                <%--</div>--%>
-            <%--</div>--%>
-        <%--</div>--%>
-    <%--</header>--%>
-    <!-- INTRO  -->
-    <div class="intro text-center">
-        <div class="title-page">Tin tức</div>
-        <div class="row">
-            <div class="col-xs-12 a-left">
-                <ul class="desc-intro">
-                    <li class="home">
-                        <a href="./ViewHome.html"><span style="color:#fff">Trang chủ</span></a>
-                        <span class="mx-1" style="color:#fff"> / </span>
-                    </li>
-                    <li class="intro-item"><span>Tin tức</span></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <!-- CONTENT  -->
-    <div class="content-tintuc">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 col-md-4">
-                    <div class="danhmuc mt-5">
-                        <h2 class="title-h2">Danh mục tin tức</h2>
-                        <div class="item-danhmuc">
-                            <p class=""><a href="">Trang chủ</a></p>
-                            <p><a href="">Giới thiệu</a></p>
-                            <p><a href="">Dự án bất động sản</a></p>
-                            <p><a href="">Tin tức</a></p>
-                            <p><a href="">Liên hệ</a></p>
-                        </div>
-                        <h2 class="title-h2">Tin tức xem nhiều</h2>
-                        <div class="item-tintuc">
-                            <div class="row">
-                                <div class="col-12 col-md-5">
-                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/vinpearl-ha-long-bay-resort-0.jpg?v=1534491225390" alt="">
-                                </div>
-                                <div class="col-12 col-md-7">
-                                    <p class="title-tintuc"><a href="">Xuất hiện căn hộ cao cấp làm mê mẩn giới
-                                        thượng lưu</a>
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="border border-bottom mt-3 "></div>
-                            <div class="row mt-2">
-                                <div class="col-12 col-md-5">
-                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/a7.jpg?v=1534491036947" alt="">
-                                </div>
-                                <div class="col-12 col-md-7">
-                                    <p class="title-tintuc"><a href="">Tiếp tục rà soát, đánh giá những bất cập liên
-                                        quan đến
-                                        tích tụ đất đai</a>
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="border border-bottom mt-3 "></div>
-                            <div class="row mt-2">
-                                <div class="col-12 col-md-5">
-                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/36-1-kmey.jpg?v=1534490952150" alt="">
-                                </div>
-                                <div class="col-12 col-md-7">
-                                    <p class="title-tintuc"><a href="">Hà Nội phê duyệt chỉ giới đường đỏ tuyến
-                                        đường khu đô
-                                        thị Gia Lâm tới ga Phú Thị</a>
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="border border-bottom mt-3 "></div>
-                            <div class="row mt-2">
-                                <div class="col-12 col-md-5">
-                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/a7.jpg?v=1534491036947" alt="">
-                                </div>
-                                <div class="col-12 col-md-7">
-                                    <p class="title-tintuc"><a href="">Chính sách ưu đãi có một không hai khi đầu tư
-                                        BĐS nghỉ
-                                        dưỡng tại Khánh Hòa</a>
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="border border-bottom mt-3 "></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-8 mt-5">
-                    <div class="row">
-                        <div class="col-12 col-md-7">
-                            <img class="image-tintuc" style="width: 99%; height: 300px;"
-                                 src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/vinpearl-ha-long-bay-resort-0.jpg?v=1534491225390" alt="">
-                        </div>
-                        <div class="col-12 col-md-5">
-                            <div class="content_blog_full">
-                                <h3><a class="title-h3" style="font-size: 20px; font-weight:700;"
-                                       title="Xuất hiện căn hộ cao cấp làm mê mẩn giới thượng lưu"
-                                       href="/xuat-hien-can-ho-cao-cap-lam-me-man-gioi-thuong-luu">Xuất
-                                    hiện căn hộ cao cấp làm mê mẩn giới thượng lưu</a></h3>
-                                <span class="time_post f">
-                                        <i style="color: #35BF76" class="fa fa-calendar icon-tintuc"></i>&nbsp;Thứ
-                                        Fri, 17/08/2018
-                                    </span>
-                                <span class="time_post">
-                                        <i style="color: #35BF76" class="fa fa-comments"
-                                           aria-hidden="true"></i>&nbsp;(2)Bình
-                                        luận</span>
-                                <div class="blog-description">
-                                    <p class="text3linsearch-btne">
-                                        Venice luôn đứng đầu trong danh sách những thành phố lãng mạn nhất
-                                        không
-                                        chỉ ở Italy mà trên toàn thế giới. Và nói đến Sky89 người ta sẽ liên
-                                        tưởng ngay “siêu phẩm” với thành phố Venice xinh đẹp củ...
-                                    </p>
-                                    <button class="btn btn-primary px-4">
-                                        <a href="./ChiTiet.html" style="color:#fff">Xem chi
-                                            tiết</a>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="border border-bottom mt-4"></div>
-                    <div class="row mt-4">
-                        <div class="col-12 col-md-4">
-                            <img style="width: 100%; max-height: 200px;" class="image-tintuc" src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/36-1-kmey.jpg?v=1534490952150"
-                                 alt="">
-                        </div>
-                        <div class="col-12 col-md-8">
-                            <h3><a class="title-h3" style="font-size: 20px; font-weight:700;"
-                                   title=" Tiếp tục rà soát, đánh giá những bất cập liên quan đến tích tụ đất đai"
-                                   href="/tiep-tuc-ra-soat-danh-gia-nhung-bat-cap-lien-quan-den-tich-tu-dat-dai">Hà
-                                Nội phê duyệt chỉ giới đường đỏ tuyến đường khu đô thị Gia Lâm tới ga Phú
-                                Thị</a></h3>
-                            <span class="time_post f"><i style="color: #35BF76" class="fa fa-calendar"></i>&nbsp;Thứ
-                                    Fri, 17/08/2018
-                                </span>
-                            <span class="time_post"><i style="color: #35BF76" class="fa fa-comments"
-                                                       aria-hidden="true"></i>&nbsp;(0)Bình
-                                    luận</span>
-                            <div class="blog-description">
-                                <p class="text3line">
-                                    Đại biểu Quốc hội Phạm Đình Cúc, Đoàn đại biểu Quốc hội tỉnh Bà Rịa - Vũng Tàu
-                                    chất vấn Phó Thủ tướng Trịnh Đình Dũng: Việc tập trung ruộng đất cùng với quá
-                                    trình cơ cấu lại ngành nông nghiệp để th...
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="border border-bottom mt-4"></div>
-                    <div class="row mt-4">
-                        <div class="col-12 col-md-4">
-                            <img style="width: 100%; max-height: 200px;" class="image-tintuc"
-                                 src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/36-1-kmey.jpg?v=1534490952150" alt="">
-                        </div>
-                        <div class="col-12 col-md-8">
-                            <h3><a class="title-h3" style="font-size: 20px; font-weight:700;"
-                                   title=" Tiếp tục rà soát, đánh giá những bất cập liên quan đến tích tụ đất đai"
-                                   href="/tiep-tuc-ra-soat-danh-gia-nhung-bat-cap-lien-quan-den-tich-tu-dat-dai">Chính
-                                sách ưu đãi có một không hai khi đầu tư BĐS nghỉ
-                                dưỡng tại Khánh Hòa</a></h3>
-                            <span class="time_post f"><i style="color: #35BF76" class="fa fa-calendar"></i>&nbsp;Thứ
-                                    Fri, 17/08/2018
-                                </span>
-                            <span class="time_post"><i style="color: #35BF76" class="fa fa-comments"
-                                                       aria-hidden="true"></i>&nbsp;(0)Bình
-                                    luận</span>
-                            <div class="blog-description">
-                                <p class="text3line">
-                                    Đại biểu Quốc hội Phạm Đình Cúc, Đoàn đại biểu Quốc hội tỉnh Bà Rịa - Vũng Tàu
-                                    chất vấn Phó Thủ tướng Trịnh Đình Dũng: Việc tập trung ruộng đất cùng với quá
-                                    trình cơ cấu lại ngành nông nghiệp để th...
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="border border-bottom mt-4"></div>
-                    <div class="row mt-4">
-                        <div class="col-12 col-md-4">
-                            <img style="width: 100%; max-height: 200px;" class="image-tintuc" src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/a7.jpg?v=1534491036947"
-                                 alt="">
-                        </div>
-                        <div class="col-12 col-md-8">
-                            <h3><a class="title-h3" style="font-size: 20px; font-weight:700;"
-                                   title=" Tiếp tục rà soát, đánh giá những bất cập liên quan đến tích tụ đất đai"
-                                   href="/tiep-tuc-ra-soat-danh-gia-nhung-bat-cap-lien-quan-den-tich-tu-dat-dai">Tiếp
-                                tục rà soát, đánh giá những bất cập liên quan đến tích tụ đất đai</a></h3>
-                            <span class="time_post f"><i style="color: #35BF76" class="fa fa-calendar"></i>&nbsp;Thứ
-                                    Fri, 17/08/2018
-                                </span>
-                            <span class="time_post"><i style="color: #35BF76" class="fa fa-comments"
-                                                       aria-hidden="true"></i>&nbsp;(0)Bình
-                                    luận</span>
-                            <div class="blog-description">
-                                <p class="text3line">
-                                    Đại biểu Quốc hội Phạm Đình Cúc, Đoàn đại biểu Quốc hội tỉnh Bà Rịa - Vũng Tàu
-                                    chất vấn Phó Thủ tướng Trịnh Đình Dũng: Việc tập trung ruộng đất cùng với quá
-                                    trình cơ cấu lại ngành nông nghiệp để th...
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- TIEN TRINH  -->
-    <div class="container text-center">
-        <div class="shop-pag text-xs-right mt-5">
-            <nav class="text-center">
-                <ul class="pagination clearfix justify-content-center">
-                    <li class="page-item disabled"><a class="page-link" href="#">«</a></li>
-                    <li class="active page-item disabled"><a class="page-link" href="javascript:;">1</a></li>
-                    <li class="page-item"><a class="page-link" onclick="doSearch(2)" href="javascript:;">2</a>
-                    </li>
-                    <li class="page-item"><a class="page-link" onclick="doSearch(2)" href="javascript:;">»</a>
-                    </li>
-                </ul>
+
+<div class="page-wrapper news-page">
+    <!-- Hero Section -->
+    <section class="news-hero" style="background: linear-gradient(rgba(0,13,61,0.6), rgba(0,13,61,0.6)), url('https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/vinpearl-ha-long-bay-resort-0.jpg?v=1534491225390') no-repeat center center; background-size: cover; height: 350px; display: flex; align-items: center; justify-content: center; text-align: center; color: white;">
+        <div class="container slide-up-fade">
+            <h1 class="display-4 fw-800 mb-2" style="font-family: 'Outfit', sans-serif;">Tin Tức & Sự Kiện</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center bg-transparent p-0 m-0">
+                    <li class="breadcrumb-item"><a href="<c:url value='/trang-chu'/>" class="text-white opacity-75 text-decoration-none">Trang chủ</a></li>
+                    <li class="breadcrumb-item active text-white fw-600" aria-current="page">Tin tức</li>
+                </ol>
             </nav>
         </div>
-    </div>
-</div>
-<!-- FOOTER  -->
-<footer class="footer">
-    <div class="container">
-        <div class="top-footer text-center mt-0">
-            <div class="logo logo-footer pt-5">
-                <a href="./ViewHome.html"><img src="https://bizweb.dktcdn.net/100/328/362/themes/894751/assets/logo_footer.png?1676257083798" alt="logo-footer"></a>
-                <p class="desc-logo-footer mt-3">Với hơn 10 năm kinh nghiệm, SkyLand tự hào là sàn
-                    mua
-                    bán, giao dịch và quảng cáo
-                    bất động sản hàng đầu tại Việt Nam</p>
-                <div class="item-footer mt-5">
-                    <div class="row">
-                        <div class="col-12 col-md-4 text-center">
-                            <div class="icon-footer">
-                                <img src="https://bizweb.dktcdn.net/100/328/362/themes/894751/assets/place_maps.png?1676257083798" alt="">
-                            </div>
-                            <div class="content-center-footer">
-                                <p class="mb-1 mt-3">Trụ sở chính</p>
-                                <p class="desc-footer">Số 46 Man Thiện, TP Thủ Đức, TP HCM</p>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-5 bg-light">
+        <div class="container container-web py-4">
+            <div class="row g-5">
+                <!-- Blog List -->
+                <div class="col-lg-8">
+                    <div class="news-feed d-flex flex-column gap-5">
+                        <!-- Big News Item 1 -->
+                        <div class="card news-card-big border-0 shadow-sm overflow-hidden slide-up-fade" style="border-radius: 24px;">
+                            <div class="row g-0">
+                                <div class="col-md-5 position-relative">
+                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/vinpearl-ha-long-bay-resort-0.jpg?v=1534491225390" alt="News" class="w-100 h-100" style="object-fit: cover; min-height: 250px;">
+                                    <div class="badge-date" style="position: absolute; top: 20px; left: 20px; background: #fff; padding: 8px 15px; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                                        <span class="d-block fw-800 fs-18 text-primary">17</span>
+                                        <span class="fs-12 text-muted fw-600">Th08</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                                    <div class="mb-2">
+                                        <span class="badge bg-primary-light text-primary px-3 py-2 rounded-pill fw-700 fs-12">Bất động sản</span>
+                                    </div>
+                                    <h3 class="fw-800 mb-3" style="color: #001d3d; font-size: 22px;">Xuất hiện căn hộ cao cấp làm mê mẩn giới thượng lưu</h3>
+                                    <p class="text-muted mb-4 fs-16 line-clamp-3">Venice luôn đứng đầu trong danh sách những thành phố lãng mạn nhất không chỉ ở Italy mà trên toàn thế giới. Và nói đến Sky89 người ta sẽ liên tưởng ngay “siêu phẩm” với thành phố Venice xinh đẹp...</p>
+                                    <div class="d-flex align-items-center justify-content-between mt-auto">
+                                        <div class="author d-flex align-items-center gap-2">
+                                            <i class="bi bi-person-circle text-primary fs-20"></i>
+                                            <span class="fs-14 fw-600 text-dark">Admin</span>
+                                        </div>
+                                        <a href="#" class="btn btn-link text-primary fw-800 p-0 text-decoration-none">Đọc thêm <i class="bi bi-arrow-right ms-1"></i></a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-4 text-center">
-                            <div class="icon-footer">
-                                <img src="https://bizweb.dktcdn.net/100/328/362/themes/894751/assets/place_phone.png?1676257083798" alt="">
-                            </div>
-                            <div class="content-center-footer">
-                                <p class="mb-1 mt-3">Hotline</p>
-                                <p class="desc-footer"><a class="a-text" href="#">098828</a></p>
+
+                        <!-- News Item 2 -->
+                        <div class="card news-card-big border-0 shadow-sm overflow-hidden slide-up-fade" style="border-radius: 24px; animation-delay: 0.1s;">
+                            <div class="row g-0">
+                                <div class="col-md-5 position-relative">
+                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/36-1-kmey.jpg?v=1534490952150" alt="News" class="w-100 h-100" style="object-fit: cover; min-height: 250px;">
+                                    <div class="badge-date" style="position: absolute; top: 20px; left: 20px; background: #fff; padding: 8px 15px; border-radius: 12px; text-align: center;">
+                                        <span class="d-block fw-800 fs-18 text-primary">17</span>
+                                        <span class="fs-12 text-muted fw-600">Th08</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                                    <div class="mb-2">
+                                        <span class="badge bg-primary-light text-primary px-3 py-2 rounded-pill fw-700 fs-12">Quy hoạch</span>
+                                    </div>
+                                    <h3 class="fw-800 mb-3" style="color: #001d3d; font-size: 22px;">Hà Nội phê duyệt chỉ giới đường đỏ tuyến đường khu đô thị Gia Lâm</h3>
+                                    <p class="text-muted mb-4 fs-16 line-clamp-3">Việc tập trung ruộng đất cùng với quá trình cơ cấu lại ngành nông nghiệp để thúc đẩy sản xuất quy mô lớn đang trở thành một xu hướng tất yếu trong quá trình phát triển kinh tế...</p>
+                                    <a href="#" class="btn btn-outline-primary px-4 py-2 fw-700 w-fit" style="border-radius: 10px;">Chi tiết</a>
+                                </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-4 text-center">
-                            <div class="icon-footer">
-                                <img src="https://bizweb.dktcdn.net/100/328/362/themes/894751/assets/place_email.png?1676257083798" alt="">
+                    </div>
+
+                    <!-- Pagination -->
+                    <nav class="mt-5 slide-up-fade">
+                        <ul class="pagination pagination-modern gap-2 justify-content-center">
+                            <li class="page-item disabled"><a class="page-link shadow-sm border-0" href="#"><i class="bi bi-chevron-left"></i></a></li>
+                            <li class="page-item active"><a class="page-link shadow-sm border-0" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link shadow-sm border-0" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link shadow-sm border-0" href="#"><i class="bi bi-chevron-right"></i></a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sidebar d-flex flex-column gap-4">
+                        <!-- Search Widget -->
+                        <div class="card border-0 shadow-sm p-4 slide-up-fade" style="border-radius: 20px;">
+                            <h4 class="fw-800 mb-3 fs-18" style="color: #001d3d;">Tìm kiếm tin tức</h4>
+                            <div class="input-group">
+                                <input type="text" class="form-control border-end-0 shadow-none bg-light" placeholder="Nhập từ khóa..." style="border-radius: 12px 0 0 12px; padding: 12px;">
+                                <button class="btn btn-primary px-3 shadow-none" type="button" style="border-radius: 0 12px 12px 0;"><i class="bi bi-search"></i></button>
                             </div>
-                            <div class="content-center-footer">
-                                <p class="mb-1 mt-3">Email</p>
-                                <p class="desc-footer"><a class="a-text" href="#">vsh@gmail.com</a>
-                                </p>
+                        </div>
+
+                        <!-- Categories Widget -->
+                        <div class="card border-0 shadow-sm p-4 slide-up-fade" style="border-radius: 20px; animation-delay: 0.1s;">
+                            <h4 class="fw-800 mb-3 fs-18" style="color: #001d3d;">Danh mục chuyên đề</h4>
+                            <div class="category-list d-flex flex-column gap-2">
+                                <a href="#" class="d-flex justify-content-between align-items-center text-decoration-none p-2 rounded hover-bg-light transition-3">
+                                    <span class="text-dark fw-600">Thị trường BĐS</span>
+                                    <span class="badge bg-light text-muted rounded-pill">12</span>
+                                </a>
+                                <a href="#" class="d-flex justify-content-between align-items-center text-decoration-none p-2 rounded hover-bg-light transition-3 text-primary">
+                                    <span class="fw-700">Dự án mới nhất</span>
+                                    <span class="badge bg-primary text-white rounded-pill">05</span>
+                                </a>
+                                <a href="#" class="d-flex justify-content-between align-items-center text-decoration-none p-2 rounded hover-bg-light transition-3">
+                                    <span class="text-dark fw-600">Tư vấn luật</span>
+                                    <span class="badge bg-light text-muted rounded-pill">08</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Popular Posts -->
+                        <div class="card border-0 shadow-sm p-4 slide-up-fade" style="border-radius: 20px; animation-delay: 0.2s;">
+                            <h4 class="fw-800 mb-3 fs-18" style="color: #001d3d;">Tin tức xem nhiều</h4>
+                            <div class="popular-list d-flex flex-column gap-3">
+                                <div class="d-flex gap-3 align-items-center">
+                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/vinpearl-ha-long-bay-resort-0.jpg?v=1534491225390" alt="Small" class="rounded-3" style="width: 80px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <h5 class="fs-14 fw-700 mb-1 line-clamp-2" style="color: #001d3d;">Xuất hiện căn hộ cao cấp làm mê mẩn...</h5>
+                                        <span class="fs-12 text-muted"><i class="bi bi-clock me-1"></i> 17/08/2018</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-3 align-items-center">
+                                    <img src="https://bizweb.dktcdn.net/thumb/large/100/328/362/articles/a7.jpg?v=1534491036947" alt="Small" class="rounded-3" style="width: 80px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <h5 class="fs-14 fw-700 mb-1 line-clamp-2" style="color: #001d3d;">Tiếp tục rà soát bất cập liên quan đất đai</h5>
+                                        <span class="fs-12 text-muted"><i class="bi bi-clock me-1"></i> 17/08/2018</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="text-center">
-                <div class="border-bottom mb-5 mt-4"></div>
-            </div>
         </div>
-        <div class="bottom-footer">
-            <div class="row">
-                <div class="col-12 col-md-3">
-                    <h4 class="title-item-bottom-footer">Thông tin công ty</h4>
-                    <p class="desc-item-bottom-footer desc-1"><a class="a-text" href="">Trang
-                        chủ</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Giới thiệu</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Dự án bất động
-                        sản</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Tin tức</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Liên hệ</a></p>
-                </div>
-                <div class="col-12 col-md-3">
-                    <h4 class="title-item-bottom-footer">Chính sách hoạt động</h4>
-                    <p class="desc-item-bottom-footer desc-1"><a class="a-text" href="">Trang
-                        chủ</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Giới thiệu</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Dự án bất động
-                        sản</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Tin tức</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Liên hệ</a></p>
-                </div>
-                <div class="col-12 col-md-3">
-                    <h4 class="title-item-bottom-footer">Hỗ trợ khách hàng</h4>
-                    <p class="desc-item-bottom-footer desc-1"><a class="a-text" href="">Trang
-                        chủ</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Giới thiệu</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Dự án bất động
-                        sản</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Tin tức</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Liên hệ</a></p>
-                </div>
-                <div class="col-12 col-md-3">
-                    <h4 class="title-item-bottom-footer">Kết nối với chúng tôi</h4>
-                    <p class="desc-item-bottom-footer desc-1"><a class="a-text" href="">Trang
-                        chủ</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Giới thiệu</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Dự án bất động
-                        sản</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Tin tức</a></p>
-                    <p class="desc-item-bottom-footer"><a class="a-text" href="">Liên hệ</a></p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="bottom-footer-2">
-        <div class="text-center desc-bottom-footer-2">@ Bản quyền thuộc về Happy Team |
-            Cung cấp bởi <a class="a-text group-name" href="#">HappyTeam</a></div>
-    </div>
-    </div>
-</footer>
+    </section>
+
+    <style>
+        .news-page { font-family: 'Outfit', sans-serif; }
+        .news-page .fw-800 { font-weight: 800; }
+        .news-page .fw-700 { font-weight: 700; }
+        .news-page .fw-600 { font-weight: 600; }
+        .news-page .fs-18 { font-size: 18px; }
+        .news-page .fs-14 { font-size: 14px; }
+        .news-page .slide-up-fade {
+            animation: slideUpFade 0.8s ease-out forwards;
+            opacity: 0; transform: translateY(30px);
+        }
+        @keyframes slideUpFade { to { opacity: 1; transform: translateY(0); } }
+        
+        .news-page .news-card-big { transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid #eee !important; }
+        .news-page .news-card-big:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1) !important;
+            border-color: #1a73e8 !important;
+        }
+        
+        .news-page .bg-primary-light { background-color: rgba(26, 115, 232, 0.1); }
+        .news-page .hover-bg-light:hover { background-color: #f8f9fa; }
+        .news-page .transition-3 { transition: 0.3s; }
+        .news-page .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        .news-page .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .news-page .w-fit { width: fit-content; }
+        
+        .news-page .pagination-modern .page-link {
+            width: 40px; height: 40px; border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            color: #555; font-weight: 700;
+        }
+        .news-page .pagination-modern .page-item.active .page-link { background: #1a73e8; color: #fff; }
+    </style>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
-</body>
-</html>

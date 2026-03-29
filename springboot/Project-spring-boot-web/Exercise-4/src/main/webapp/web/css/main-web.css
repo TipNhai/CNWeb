@@ -581,3 +581,26 @@ img { max-width: 100%; display: block; }
   border-radius: 8px;
 }
 .mobile-menu a:hover { background: var(--primary-light); color: var(--primary); }
+
+/* =====================================================
+   PERFORMANCE OPTIMIZATIONS
+   ===================================================== */
+
+/* GPU acceleration cho hero animation */
+.ken-burns {
+  will-change: transform;
+}
+
+/* Lazy render cho các section dưới fold */
+.section,
+.section-subscribe,
+.web-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 500px;
+}
+
+/* Tối ưu image rendering */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}

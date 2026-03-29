@@ -92,13 +92,16 @@
                                     
                                     <c:choose>
                                         <c:when test="${not empty item.image}">
-                                            <img src="<c:url value='${item.image}'/>" alt="${item.name}" class="w-100 h-100" style="object-fit: cover;">
+                                            <img src="<c:url value='${item.image}'/>" alt="${item.name}" class="w-100 h-100" style="object-fit: cover;" loading="lazy">
                                         </c:when>
                                         <c:otherwise>
                                             <c:set var="defaultImage" value="urban-area.jpg"/>
                                             <c:if test="${loop.index % 3 == 1}"><c:set var="defaultImage" value="luxury-residence.jpg"/></c:if>
                                             <c:if test="${loop.index % 3 == 2}"><c:set var="defaultImage" value="acm-building.jpg"/></c:if>
-                                            <img src="${pageContext.request.contextPath}/web/images/pictures/${defaultImage}" alt="${item.name}" class="w-100 h-100" style="object-fit: cover;">
+                                            <img src="${pageContext.request.contextPath}/web/images/pictures/${defaultImage}"
+                                                 alt="${item.name}" class="w-100 h-100"
+                                                 style="object-fit: cover;"
+                                                 loading="lazy">
                                         </c:otherwise>
                                     </c:choose>
                                 </div>
@@ -113,13 +116,21 @@
                                     </div>
 
                                     <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-auto">
-                                        <div class="card-price fw-800 text-dark" style="font-size: 19px;">
-                                            <c:choose>
-                                                <c:when test="${not empty item.rentPrice}">${item.rentPrice} Tỷ VND</c:when>
-                                                <c:otherwise>8.5 Tỷ VND</c:otherwise>
-                                            </c:choose>
+                                        <div>
+                                            <div class="text-muted fw-600" style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">Giá thuê tổng / tháng</div>
+                                            <div class="card-price fw-800" style="font-size: 19px; color: #f27a21;">
+                                                <c:choose>
+                                                    <c:when test="${not empty item.rentPrice and not empty item.rentArea}">
+                                                        <c:set var="firstArea" value="${fn:split(item.rentArea, ',')[0]}" />
+                                                        ${(item.rentPrice * firstArea) / 1000} triệu
+                                                    </c:when>
+                                                    <c:otherwise><span class="fs-15 text-muted fw-600">Liên hệ để biết giá</span></c:otherwise>
+                                                </c:choose>
+                                            </div>
                                         </div>
-                                        <a href="<c:url value='/san-pham'/>" class="btn btn-outline-primary btn-sm px-4 fw-800" style="border-radius: 10px; border-width: 2px;">CHI TIẾT</a>
+                                        <a href="<c:url value='/toa-nha/${item.id}'/>"
+                                           class="btn btn-outline-primary btn-sm px-4 fw-800"
+                                           style="border-radius: 10px; border-width: 2px;">CHI TIẾT</a>
                                     </div>
                                 </div>
                             </div>

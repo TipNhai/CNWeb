@@ -4,8 +4,6 @@
 <div class="page-wrapper">
     <!-- SLIDESHOW & PREMIUM UI -->
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap');
-        
         .hero-carousel {
             height: 650px;
             overflow: hidden;
@@ -256,7 +254,10 @@
                                     <c:set var="defaultImage" value="urban-area.jpg"/>
                                     <c:if test="${loop.index % 3 == 1}"><c:set var="defaultImage" value="luxury-residence.jpg"/></c:if>
                                     <c:if test="${loop.index % 3 == 2}"><c:set var="defaultImage" value="acm-building.jpg"/></c:if>
-                                    <img src="${pageContext.request.contextPath}/web/images/pictures/${defaultImage}" alt="${item.name}" class="w-100 h-100" style="object-fit: cover;">
+                                    <img src="${pageContext.request.contextPath}/web/images/pictures/${defaultImage}"
+                                         alt="${item.name}" class="w-100 h-100"
+                                         style="object-fit: cover;"
+                                         loading="lazy">
                                 </c:otherwise>
                             </c:choose>
                         </div>
@@ -270,15 +271,20 @@
                                 <span class="text-muted">• 100 đánh giá</span>
                             </div>
 
-                            <div class="card-price fw-800 text-dark" style="font-size: 18px;">
-                                <c:choose>
-                                    <c:when test="${not empty item.rentPrice}">
-                                        ${item.rentPrice} Tỷ VND
-                                    </c:when>
-                                    <c:otherwise>
-                                        8.5 Tỷ VND
-                                    </c:otherwise>
-                                </c:choose>
+                            <div>
+                                <div class="text-muted fw-600" style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">Giá thuê tổng / tháng</div>
+                                <div class="card-price fw-800" style="font-size: 18px; color: #f27a21;">
+                                    <c:choose>
+                                        <c:when test="${not empty item.rentPrice and not empty item.rentArea}">
+                                            <c:set var="firstArea" value="${fn:split(item.rentArea, ',')[0]}" />
+                                            ${(item.rentPrice * firstArea) / 1000} triệu
+                                        </c:when>
+                                        <c:otherwise><span class="fs-14 text-muted fw-600">Liên hệ để biết giá</span></c:otherwise>
+                                    </c:choose>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <a href="<c:url value='/toa-nha/${item.id}'/>" class="btn btn-outline-primary btn-sm px-4 fw-700" style="border-radius: 10px; border-width: 2px; font-family:'Outfit',sans-serif;">CHI TIẾT</a>
                             </div>
                         </div>
                     </div>
